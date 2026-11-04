@@ -1,0 +1,1 @@
+Hello everyone, and now we will show you what is happening with the game at the moment.
